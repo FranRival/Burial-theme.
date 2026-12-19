@@ -1,0 +1,1239 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Orbital\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-03-06 10:25+0000\n"
+"PO-Revision-Date: 2021-08-17 20:34+0000\n"
+"Last-Translator: admin\n"
+"Language-Team: Español\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.5.3; wp-5.8"
+
+#: inc/woocommerce-filters.php:308
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d elemento"
+msgstr[1] "%d elementos"
+
+#: inc/class-wp-license-manager-client.php:55
+#: inc/class-wp-license-manager-client.php:99
+#, php-format
+msgid "%s License"
+msgstr "%s Licencia"
+
+#: template-parts/header/header-default.php:50
+#: template-parts/header/header-jumbotron.php:28
+msgid "404: Page Not Found"
+msgstr "404: Página no encontrada"
+
+#: inc/customizer-parts/customizer-control.php:47
+msgid "Aceptar"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:91
+msgid "Activar "
+msgstr ""
+
+#: inc/meta-box.php:68
+msgid "Activate / Deactivate layout"
+msgstr "Activar / Desactivar Diseño"
+
+#: inc/meta-box.php:109
+msgid "Add Custom Code"
+msgstr "Agregar código personalizado"
+
+#: inc/meta-box.php:120
+msgid "Add Footer Code"
+msgstr "Agregar código de pie de página"
+
+#: inc/meta-box.php:114
+msgid "Add Header Code"
+msgstr "Agregar código de encabezado"
+
+#: functions.php:144 functions.php:153 functions.php:163 functions.php:173
+#: functions.php:182 functions.php:191 functions.php:200 functions.php:209
+#: functions.php:218 functions.php:227 functions.php:237 functions.php:247
+msgid "Add widgets here."
+msgstr "Añade widgets aquí"
+
+#: inc/customizer-parts/customizer-advertisment.php:15
+msgid "Adsense and Analytics"
+msgstr "Publicidad y Analytics"
+
+#: inc/meta-box.php:79
+msgid "Advertisment"
+msgstr "Publicidad"
+
+#: inc/customizer-parts/customizer-advertisment.php:87
+msgid "After Archive"
+msgstr "Después de la categoría"
+
+#: inc/customizer-parts/customizer-advertisment.php:91
+msgid "After Archive Mobile"
+msgstr "Después de la categoría en móvil"
+
+#: inc/customizer-parts/customizer-social.php:61
+msgid "After Content"
+msgstr "Después del contenido"
+
+#: inc/customizer-parts/customizer-advertisment.php:88
+msgid "After Description Archive"
+msgstr "Después de la descripción de la categoría"
+
+#: inc/customizer-parts/customizer-advertisment.php:92
+msgid "After Description Archive Mobile"
+msgstr "Después de la descripción de la categoría en móvil"
+
+#: inc/customizer-parts/customizer-advertisment.php:86
+msgid "After Featured Archive"
+msgstr "Después de destacados en categoría"
+
+#: inc/customizer-parts/customizer-advertisment.php:90
+msgid "After Featured Archive Mobile"
+msgstr "Después de destacados en categoría en móvil"
+
+#: inc/customizer-parts/customizer-advertisment.php:68
+msgid "After Featured Home"
+msgstr "Después de los destacados en principal"
+
+#: inc/customizer-parts/customizer-advertisment.php:71
+msgid "After Featured Home Mobile"
+msgstr "Después de los destacados en principal en móvil"
+
+#: inc/customizer-parts/customizer-advertisment.php:69
+msgid "After Home"
+msgstr "Después de la página principal"
+
+#: inc/customizer-parts/customizer-advertisment.php:72
+msgid "After Home Mobile"
+msgstr "Después de la página principal en móvil"
+
+#: inc/customizer-parts/customizer-advertisment.php:81
+msgid "After Page Content"
+msgstr "Después de la página"
+
+#: inc/customizer-parts/customizer-advertisment.php:84
+msgid "After Page Content Mobile"
+msgstr "Después de la página en móvil"
+
+#: inc/customizer-parts/customizer-advertisment.php:75
+msgid "After Single Content"
+msgstr "Después de la entrada"
+
+#: inc/customizer-parts/customizer-advertisment.php:78
+msgid "After Single Content Mobile"
+msgstr "Después de la entrada en móvil"
+
+#: inc/customizer-parts/customizer-social.php:234
+#: inc/customizer-parts/customizer-social.php:278
+#: inc/customizer-parts/customizer-social.php:323
+#: inc/customizer-parts/customizer-social.php:368
+msgid "All devices"
+msgstr "Todos los dispositivos"
+
+#: inc/customizer-parts/customizer-control.php:440
+msgid "Analytics Code"
+msgstr "Código de Analytics"
+
+#: inc/customizer-parts/customizer-advertisment.php:41
+msgid "Archive Ads"
+msgstr "Publicidad de Archivos"
+
+#: inc/customizer-parts/customizer-advertisment.php:61
+msgid "Archive Mobile Ads"
+msgstr "Publicidad de Archivos en móvil"
+
+#: inc/customizer-parts/customizer-social.php:27
+msgid "Archives"
+msgstr "Archivos"
+
+#: functions.php:189
+msgid "Archives Sidebar"
+msgstr "Barra lateral en taxonomias"
+
+#: inc/customizer-parts/customizer-advertisment.php:85
+msgid "Before Archive"
+msgstr "Antes de la categoría"
+
+#: inc/customizer-parts/customizer-advertisment.php:89
+msgid "Before Archive Mobile"
+msgstr "Antes de la categoría en móvil"
+
+#: inc/customizer-parts/customizer-social.php:55
+msgid "Before Content"
+msgstr "Antes del contenido"
+
+#: inc/customizer-parts/customizer-advertisment.php:67
+msgid "Before Home"
+msgstr "Antes de la página principal"
+
+#: inc/customizer-parts/customizer-advertisment.php:70
+msgid "Before Home Mobile"
+msgstr "Antes de página principal en móvil"
+
+#: inc/customizer-parts/customizer-advertisment.php:79
+msgid "Before Page Content"
+msgstr "Antes de la página"
+
+#: inc/customizer-parts/customizer-advertisment.php:82
+msgid "Before Page Content Mobile"
+msgstr "Antes de la página en móvil"
+
+#: inc/customizer-parts/customizer-advertisment.php:73
+msgid "Before Single Content"
+msgstr "Antes de la entrada"
+
+#: inc/customizer-parts/customizer-advertisment.php:76
+msgid "Before Single Content Mobile"
+msgstr "Antes de la entrada en móvil"
+
+#. Author of the theme
+msgid "BIGSEO"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:218
+msgid "Bloquear navegación"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:350
+msgid "Botón guardar configuración"
+msgstr ""
+
+#: inc/template-tags.php:156
+#, php-format
+msgid "by %s"
+msgstr "por %s"
+
+#: inc/customizer-parts/customizer-gdpr.php:379
+msgid "Cambiar Codigos"
+msgstr ""
+
+#: inc/customizer-parts/customizer-woocommerce.php:109
+msgid "Cantidad de productos"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:238
+msgid "Centrado"
+msgstr ""
+
+#: inc/customizer-parts/ei/control.php:13
+msgid ""
+"Click the button below to export the customization settings for this theme."
+msgstr ""
+"Apretar al botón para exportar la configuración de personalización para este "
+"tema."
+
+#: inc/customizer-parts/customizer-control.php:560
+msgid "Cluster Image Height"
+msgstr "Altura de la imagen del clúster"
+
+#: inc/customizer-parts/customizer-control.php:547
+msgid "Cluster Image Width"
+msgstr "Anchura de la imagen del clúster"
+
+#: comments.php:45
+msgid "Comment navigation"
+msgstr "Navegación de comentarios"
+
+#: comments.php:32
+#, php-format
+msgid "Comments (%1$s)"
+msgstr "Comentarios (%1$s)"
+
+#: comments.php:19
+msgid "Comments are closed."
+msgstr "Los comentarios están cerrados."
+
+#: inc/class-wp-license-manager-client.php:159
+msgid "Complete the setup now."
+msgstr "Completa la instalación ahora."
+
+#: inc/customizer-parts/customizer-control.php:46
+msgid "Configuración"
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:43
+msgid "Configuración de Cookies"
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:338
+msgid "Container Width"
+msgstr "Ancho de contenedor"
+
+#: functions.php:235
+msgid "Content 404"
+msgstr "Contenido 404"
+
+#: inc/customizer-parts/customizer-control.php:352
+msgid "Content-Sidebar Relation"
+msgstr "Relación Contenido-Barra Lateral "
+
+#: inc/meta-box.php:140 inc/customizer-parts/customizer-gdpr.php:176
+#: inc/customizer-parts/customizer-control.php:53
+msgid "Cookies de funcionalidad"
+msgstr ""
+
+#: inc/meta-box.php:141 inc/customizer-parts/customizer-gdpr.php:181
+#: inc/customizer-parts/customizer-control.php:57
+msgid "Cookies de rastreo y rendimiento"
+msgstr ""
+
+#: inc/meta-box.php:142 inc/customizer-parts/customizer-gdpr.php:186
+#: inc/customizer-parts/customizer-control.php:61
+msgid "Cookies de seguimiento y publicidad"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:171
+#: inc/customizer-parts/customizer-control.php:69
+msgid "Cookies estrictamente necesarias"
+msgstr ""
+
+#: inc/meta-box.php:62
+msgid "Custom Sidebar"
+msgstr "Barra lateral personalizada"
+
+#: inc/customizer-parts/customizer-control.php:452
+msgid "Código de Adsense"
+msgstr ""
+
+#: inc/customizer-parts/customizer-advertisment.php:21
+msgid "Códigos Analytics y Adsense"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:135
+#: inc/customizer-parts/customizer-gdpr.php:374
+msgid "Códigos JavaScript"
+msgstr ""
+
+#: inc/customizer-parts/customizer-performance.php:241
+msgid "Default Prefetch URLs"
+msgstr "Urls de Prefetch por defecto"
+
+#: inc/customizer-parts/customizer-gdpr.php:257
+msgid "Derecha"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:120
+msgid "Descripción de la sección"
+msgstr ""
+
+#: inc/woocommerce-filters.php:66 inc/woocommerce-filters.php:84
+msgid "Detailed category info to appear below the product list"
+msgstr "Información detallada de la categoria"
+
+#: inc/woocommerce-filters.php:64 inc/woocommerce-filters.php:80
+msgid "Details"
+msgstr "Detalles"
+
+#: inc/customizer-parts/customizer-social.php:229
+#: inc/customizer-parts/customizer-social.php:273
+#: inc/customizer-parts/customizer-social.php:318
+#: inc/customizer-parts/customizer-social.php:363
+msgid "Device Selector"
+msgstr "Selección de dispositivo"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:144
+msgid "Display post date?"
+msgstr "¿Mostrar fecha?"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:149
+msgid "Display thumbnail?"
+msgstr "¿Mostrar thumbnail?"
+
+#: inc/customizer-parts/ei/control.php:28
+msgid "Download and import image files?"
+msgstr "Descargar e importar las imágenes?"
+
+#: inc/customizer-parts/customizer-gdpr.php:166
+msgid "Editor de aspecto"
+msgstr ""
+
+#: inc/customizer-parts/customizer-social.php:334
+msgid "Enable After Content Social"
+msgstr "Activar Redes Sociales después del contenido"
+
+#: inc/customizer-parts/customizer-social.php:289
+msgid "Enable Before Content Social"
+msgstr "Activar Redes Sociales antes del contenido"
+
+#: inc/customizer-parts/customizer-social.php:222
+#: inc/customizer-parts/customizer-social.php:266
+#: inc/customizer-parts/customizer-social.php:311
+#: inc/customizer-parts/customizer-social.php:356
+msgid "Enable Count"
+msgstr "Activar contador"
+
+#: inc/customizer-parts/customizer-social.php:200
+msgid "Enable Fixed Bottom Social"
+msgstr "Activar Redes Sociales en Barra Inferior Fija"
+
+#: inc/customizer-parts/customizer-social.php:245
+msgid "Enable Fixed Side Social"
+msgstr "Activar Redes Sociales Lateral Fijo"
+
+#: inc/customizer-parts/customizer-performance.php:227
+msgid "Enable Quicklink"
+msgstr "Habilitar Quicklink"
+
+#: inc/customizer-parts/customizer-export-import.php:166
+#: inc/customizer-parts/customizer-export-import.php:170
+msgid ""
+"Error importing settings! Please check that you uploaded a customizer export "
+"file."
+msgstr ""
+"Error al importar la configuración! Por favor, comprueba que has subido un "
+"archivo correcto de configuración."
+
+#: inc/customizer-parts/customizer-export-import.php:154
+msgid "Error importing settings! Please try again."
+msgstr "Error al importar la configuración! Por favor, inténtalo de nuevo."
+
+#: inc/customizer-parts/customizer-export-import.php:174
+msgid ""
+"Error importing settings! The settings you uploaded are not for the current "
+"theme."
+msgstr ""
+"Error al importar la configuración! La configuración que intentas subir no "
+"es del tema correcto."
+
+#: inc/customizer-parts/customizer-performance.php:210
+#: inc/customizer-parts/customizer-control.php:548
+#: inc/customizer-parts/customizer-control.php:561
+msgid "Es necesario regenerar todas las miniaturas"
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:60
+msgid ""
+"Estas cookies son utilizadas para enseñarte anuncios que pueden ser "
+"interesantes basados en tus costumbres de navegación.Estas cookies, servidas "
+"por nuestros proveedores de contenido y/o de publicidad, pueden combinar la "
+"información que ellos recogieron de nuestro sitio web con otra información "
+"recopilada por ellos en relación con las actividades de su navegador a "
+"través de su red de sitios web.Si eliges cancelar o inhabilitar las cookies "
+"de seguimiento y publicidad, seguirás viendo anuncios pero estos podrían no "
+"ser de tu interés."
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:52
+msgid ""
+"Estas cookies son utilizadas para proveerte una experiencia más "
+"personalizada y recordar tus elecciones en nuestra web.Por ejemplo, podemos "
+"utilizar cookies de funcionalidad para recordar tus preferencias de idioma o "
+"tus detalles de acceso."
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:56
+msgid ""
+"Estas cookies son utilizadas para recopilar información, para analizar el "
+"tráfico y la forma en que los usuarios utilizan nuestra web.Por ejemplo, "
+"estas cookies pueden recopilar datos como cuánto tiempo llevas navegado en "
+"nuestro sitio web o qué páginas visitas, cosa que nos ayuda a comprender "
+"cómo podemos mejorar nuestra web para ti.La información recopilada con estas "
+"cookies de rastreo y rendimiento no identifican a ningún visitante "
+"individual."
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:68
+msgid ""
+"Estos cookies son esenciales para proveerte los servicios disponibles en "
+"nuestra web y para permitirte utilizar algunas características de nuestra "
+"web.Sin estas cookies, no podemos proveer algunos servicios de nuestro sitio "
+"web."
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:512
+msgid "Excerpt Length"
+msgstr "Longitud de la descripción"
+
+#: inc/customizer-parts/customizer-performance.php:195
+msgid "Exclude jQuery on Fix Render Blocking"
+msgstr "Excluir jQuery del Bloqueo de Renderizado"
+
+#: inc/customizer-parts/ei/control.php:10
+#: inc/customizer-parts/ei/control.php:15
+msgid "Export"
+msgstr "Exportar"
+
+#: inc/customizer-parts/customizer-export-import.php:54
+msgid "Export/Import"
+msgstr "Exportar/Importar"
+
+#: inc/meta-box.php:149
+msgid "File Optimization"
+msgstr "Optimización de archivos"
+
+#: inc/customizer-parts/customizer-performance.php:157
+msgid "Fix Render Blocking"
+msgstr "Arregñar Bloqueo de Renderizado"
+
+#: inc/customizer-parts/customizer-performance.php:169
+msgid "Fix Render Blocking CSS"
+msgstr "Arreglar Bloqueo de Renderizado CSS"
+
+#: inc/customizer-parts/customizer-performance.php:182
+msgid "Fix Render Blocking JS"
+msgstr "Arreglar Bloqueo de Renderizado JS"
+
+#: inc/customizer-parts/customizer-social.php:43
+msgid "Fixed Bottom"
+msgstr "Inferior Fijo"
+
+#: inc/customizer-parts/customizer-social.php:49
+msgid "Fixed Side"
+msgstr "Lateral Fijo"
+
+#: functions.php:198
+msgid "Footer Widget Area 1"
+msgstr "Zona de widgets Pie 1"
+
+#: functions.php:207
+msgid "Footer Widget Area 2"
+msgstr "Zona de widgets Pie 2"
+
+#: functions.php:216
+msgid "Footer Widget Area 3"
+msgstr "Zona de widgets Pie 3"
+
+#: functions.php:225
+msgid "Footer Widget Area 4"
+msgstr "Zona de widgets Pie 4"
+
+#: inc/meta-box.php:131
+msgid "Force GDPR for code above"
+msgstr "Forzar GDPR para el código anterior"
+
+#: inc/meta-box.php:137
+msgid "GDPR type of code above"
+msgstr "Tipo de código GDPR anterior"
+
+#: inc/customizer-parts/customizer-control.php:42
+msgid "Guardar configuración"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:205
+msgid "Habilitar Cookies "
+msgstr ""
+
+#: inc/customizer-parts/customizer-social.php:28
+msgid "Home"
+msgstr "Página Principal"
+
+#: inc/customizer-parts/customizer-advertisment.php:26
+msgid "Home Ads"
+msgstr "Publicidad de Página Principal"
+
+#: inc/customizer-parts/customizer-advertisment.php:46
+msgid "Home Mobile Ads"
+msgstr "Publicidad de Página Principal en móvil"
+
+#: inc/customizer-parts/customizer-woocommerce.php:85
+msgid "Home Section"
+msgstr "Sección Página Principal"
+
+#. Author URI of the theme
+msgid "http://romualdfons.com/"
+msgstr "http://romualdfons.com/"
+
+#. URI of the theme
+msgid "https://orbitalthemes.net/"
+msgstr "https://orbitalthemes.net/"
+
+#: inc/customizer-parts/customizer-social.php:230
+#: inc/customizer-parts/customizer-social.php:274
+#: inc/customizer-parts/customizer-social.php:319
+#: inc/customizer-parts/customizer-social.php:364
+msgid "If you have a cache plugin, maybe you should refresh cache."
+msgstr "Si tienes un plugin de caché, quizá deberías vaciar el caché."
+
+#: inc/customizer-parts/ei/control.php:20
+#: inc/customizer-parts/ei/control.php:33
+msgid "Import"
+msgstr "Importar"
+
+#: inc/woocommerce-filters.php:218
+msgid "In Stock"
+msgstr "Producto disponible"
+
+#: inc/customizer-parts/customizer-control.php:445
+msgid "Insert Analytics Code with script tag"
+msgstr "Inserta el código de Analytics con la etiqueta script"
+
+#: inc/class-wp-license-manager-client.php:94
+msgid "Insert your license information to enable updates."
+msgstr "Añade tus datos de licencia para activar las actualizaciones"
+
+#: inc/customizer-parts/customizer-control.php:457
+msgid "Inserta el código de Adsense con la etiqueta script"
+msgstr ""
+
+#: template-parts/none/content-none.php:15
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+"Parace que no podemos encontrar lo que estas buscando. Quizá el buscador te "
+"ayude."
+
+#: inc/customizer-parts/customizer-gdpr.php:256
+msgid "Izquierda"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:377
+msgid ""
+"La gestión de las cookies de seguimiento y publicidad se gestionan des del "
+"menú \"Publicidad y Analytics\""
+msgstr ""
+
+#: functions.php:101
+msgid "Lasts Posts"
+msgstr "Últimas publicaciones"
+
+#: inc/customizer-parts/customizer-control.php:81
+msgid "Layout Settings"
+msgstr "Opciones de apariencia"
+
+#: inc/customizer-parts/customizer-performance.php:208
+msgid "Lazy Load (Experimental)"
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:45
+msgid "Lea nuestra política de cookies"
+msgstr ""
+
+#: inc/wpgallery.php:242
+msgid "Legend"
+msgstr "Leyenda"
+
+#: inc/class-wp-license-manager-client.php:72
+msgid "License"
+msgstr "Licencia"
+
+#: inc/class-wp-license-manager-client.php:78
+msgid "License e-mail address"
+msgstr "Email de licencia"
+
+#: inc/class-wp-license-manager-client.php:85
+msgid "License key"
+msgstr "Clave de licencia"
+
+#: inc/customizer-parts/customizer-control.php:308
+msgid "Link Color"
+msgstr "Color de enlaces"
+
+#: inc/customizer-parts/customizer-control.php:99
+msgid "Loops Settings"
+msgstr "Opciones de listado"
+
+#: inc/wpgallery.php:234
+msgid "Masonry"
+msgstr "Masonry"
+
+#: inc/customizer-parts/customizer-gdpr.php:270
+msgid "Mensaje de aviso de cookies"
+msgstr ""
+
+#: inc/customizer-parts/customizer-advertisment.php:80
+msgid "Middle Page Content"
+msgstr "Dentro de la página"
+
+#: inc/customizer-parts/customizer-advertisment.php:83
+msgid "Middle Page Content Mobile"
+msgstr "Dentro de la página en móvil"
+
+#: inc/customizer-parts/customizer-advertisment.php:74
+msgid "Middle Single Content"
+msgstr "Dentro de la entrada"
+
+#: inc/customizer-parts/customizer-advertisment.php:77
+msgid "Middle Single Content Mobile"
+msgstr "Dentro de la entrada en móvil"
+
+#: inc/meta-box.php:51
+msgid "Modify appearance"
+msgstr "Modificar apariencia"
+
+#: inc/customizer-parts/customizer-control.php:317
+msgid "Navbar Background Color"
+msgstr "Color de fondo del Menú"
+
+#: inc/customizer-parts/customizer-control.php:326
+msgid "Navbar Link Color"
+msgstr "Color de enlaces del menú"
+
+#: inc/customizer-parts/customizer-control.php:387
+msgid "Navbar Search"
+msgstr "Barra de Búsqueda en el menú"
+
+#: functions.php:180
+msgid "No advertisment Sidebar"
+msgstr "Barra lateral sin publicidad"
+
+#: inc/customizer-parts/customizer-gdpr.php:106
+msgid "Nombre de la sección"
+msgstr ""
+
+#: template-parts/none/content-none.php:5
+msgid "Nothing Found"
+msgstr "Nada encontrado"
+
+#: inc/customizer-parts/customizer-woocommerce.php:65
+msgid "Novedades"
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:526
+msgid "Number of columns"
+msgstr "Numero de columnas"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:138
+msgid "Number of posts to show:"
+msgstr "Número de entradas para mostrar"
+
+#: inc/customizer-parts/customizer-woocommerce.php:102
+msgid "Number of products"
+msgstr "Numero de productos"
+
+#: inc/customizer-parts/customizer-performance.php:152
+msgid ""
+"One domain per line. Format //example.com \n"
+"Ex. //fonts.googleapis.com"
+msgstr ""
+"Un dominio por línea. Formato //ejemplo.com \n"
+"Ej. //fonts.googleapis.com"
+
+#: inc/customizer-parts/customizer-performance.php:245
+msgid "One per line"
+msgstr "Un por línea"
+
+#: inc/customizer-parts/customizer-performance.php:30
+msgid ""
+"One per line \n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"Un por línea\n"
+"Ej. https://ejemplo.com/font.woff2"
+
+#: inc/customizer-parts/customizer-performance.php:90
+msgid ""
+"One per line \n"
+"Ex. https://example.com/image.jpg"
+msgstr ""
+"Un por línea\n"
+"Ej. https://ejemplo.com/imagen.jpg"
+
+#: inc/customizer-parts/customizer-performance.php:70
+msgid ""
+"One per line \n"
+"Ex. https://example.com/script.css"
+msgstr ""
+"Un por línea\n"
+"Ej. https://ejemplo.com/script.css"
+
+#: inc/customizer-parts/customizer-performance.php:50
+msgid ""
+"One per line \n"
+"Ex. https://example.com/style.css"
+msgstr ""
+"Un por línea\n"
+"Ej. https://ejemplo.com/style.css"
+
+#: inc/customizer-parts/customizer-performance.php:110
+msgid ""
+"One per line \n"
+"Ex. https://example.com/videoembed/"
+msgstr ""
+"Un por línea\n"
+"Ej. https://ejemplo.com/videoembed/"
+
+#: inc/customizer-parts/customizer-performance.php:131
+msgid ""
+"One url per line\n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"Un por línea\n"
+"Ej. https://ejemplo.com/font.woff2"
+
+#: inc/customizer-parts/customizer-social.php:236
+#: inc/customizer-parts/customizer-social.php:280
+#: inc/customizer-parts/customizer-social.php:325
+#: inc/customizer-parts/customizer-social.php:370
+msgid "Only Desktop"
+msgstr "Sólo Escritorio"
+
+#: inc/customizer-parts/customizer-social.php:235
+#: inc/customizer-parts/customizer-social.php:279
+#: inc/customizer-parts/customizer-social.php:324
+#: inc/customizer-parts/customizer-social.php:369
+msgid "Only Mobile"
+msgstr "Sólo Móvil"
+
+#: inc/customizer-parts/customizer-gdpr.php:160
+msgid "Opciones de Cookies (GDPR)"
+msgstr ""
+
+#: inc/meta-box.php:225
+msgid "Option Page"
+msgstr "Opciones de página"
+
+#. Name of the theme
+#: inc/gutenberg/gutenberg.php:55
+msgid "Orbital"
+msgstr "Orbital"
+
+#: inc/customizer-parts/customizer-control.php:396
+msgid "Orbital Menu"
+msgstr "Orbital Menu"
+
+#: inc/back-compat.php:25 inc/back-compat.php:31 inc/back-compat.php:39
+#, php-format
+msgid ""
+"Orbital requires at least WordPress version 4.7. You are running version %s. "
+"Please upgrade and try again."
+msgstr ""
+"Orbital necesita al menos la versión 4.7 de Wordpress. Usted tiene la "
+"versión %s. Por favor actualice y inténtelo de nuevo."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:23
+msgid "Orbital: Recent Posts"
+msgstr "Orbital: Entradas recientes"
+
+#: inc/customizer-parts/customizer-woocommerce.php:98
+msgid "Ordenar por ..."
+msgstr ""
+
+#: inc/customizer-parts/customizer-woocommerce.php:93
+msgid "Order by"
+msgstr "Ordenar por"
+
+#: inc/meta-box.php:143 inc/customizer-parts/customizer-gdpr.php:191
+#: inc/customizer-parts/customizer-control.php:65
+msgid "Otras Cookies"
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:64
+msgid "Otras cookies no contempladas en los puntos anteriores."
+msgstr ""
+
+#: inc/customizer-parts/customizer-social.php:26
+msgid "Page"
+msgstr "Página"
+
+#: inc/customizer-parts/customizer-advertisment.php:36
+msgid "Page Ads"
+msgstr "Publicidad de Páginas"
+
+#: functions.php:171
+msgid "Page Home Sidebar"
+msgstr "Barra lateral de página principal"
+
+#: inc/customizer-parts/customizer-advertisment.php:56
+msgid "Page Mobile Ads"
+msgstr "Publicidad de Páginas en móvil"
+
+#: functions.php:151
+msgid "Pages Sidebar"
+msgstr "Barra lateral de páginas"
+
+#: inc/customizer-parts/customizer-performance.php:9
+msgid "Performance Settings"
+msgstr "Configuración de Rendimiento"
+
+#: inc/customizer-parts/customizer-gdpr.php:239
+msgid "Pie de página"
+msgstr ""
+
+#. Name of the template
+#: inc/meta-box.php:97
+msgid "Pilar Page"
+msgstr "Página Pilar"
+
+#: functions.php:161
+msgid "Pilar Pages Sidebar"
+msgstr "Barra Lateral de páginas pilar"
+
+#: inc/customizer-parts/customizer-export-import.php:35
+msgid "Please choose a file to import."
+msgstr "Por favor, seleccione un archivo a importar."
+
+#: inc/class-wp-license-manager-client.php:150
+#, php-format
+msgid "Please enter your email and license key to enable updates to %s."
+msgstr ""
+"Por favor introduce el email y clave de licencia para activar las "
+"actualizaciones de %s."
+
+#: inc/customizer-parts/customizer-gdpr.php:252
+msgid "Posición de la pestaña para cambiar las preferencias"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:234
+msgid "Posición del widget"
+msgstr ""
+
+#: inc/customizer-parts/customizer-social.php:216
+#: inc/customizer-parts/customizer-social.php:260
+#: inc/customizer-parts/customizer-social.php:305
+#: inc/customizer-parts/customizer-social.php:350
+msgid "Post Types"
+msgstr "Tipos de plantilla"
+
+#: inc/customizer-parts/customizer-social.php:25
+msgid "Posts"
+msgstr "Entradas"
+
+#: inc/customizer-parts/customizer-control.php:87
+msgid "Posts Settings"
+msgstr "Opciones de entradas"
+
+#: functions.php:142
+msgid "Posts Sidebar"
+msgstr "Barra lateral de entradas"
+
+#: inc/customizer-parts/customizer-woocommerce.php:66
+msgid "Precio"
+msgstr ""
+
+#: inc/customizer-parts/customizer-performance.php:116
+msgid "Preconnect (URL)"
+msgstr "Añadir \"Preconnect\" (URL)"
+
+#: inc/customizer-parts/customizer-performance.php:137
+msgid "Prefetch (Domain)"
+msgstr "Añadir \"Prefetch\" (Dominios)"
+
+#: inc/customizer-parts/customizer-performance.php:95
+msgid "Preload Embed (iframes)"
+msgstr "Precargar Iframes"
+
+#: inc/customizer-parts/customizer-performance.php:15
+msgid "Preload Fonts"
+msgstr "Precargar Tipografias"
+
+#: inc/customizer-parts/customizer-performance.php:75
+msgid "Preload Images"
+msgstr "Precargar Imágenes"
+
+#: inc/customizer-parts/customizer-performance.php:55
+msgid "Preload Scripts (JS)"
+msgstr "Precargar Scripts (JS)"
+
+#: inc/customizer-parts/customizer-performance.php:35
+msgid "Preload Styles (CSS)"
+msgstr "Precargar Estilos (CSS)"
+
+#: functions.php:43
+msgid "Primary Menu"
+msgstr "Menú principal"
+
+#. Description of the theme
+msgid "Proudly coded by BIGSEO"
+msgstr "Orgullosamente programado por BIGSEO"
+
+#: inc/customizer-parts/customizer-control.php:576
+#: inc/customizer-parts/customizer-control.php:586
+#: inc/customizer-parts/customizer-control.php:596
+msgid "Puedes introducir una URL. Por ejemplo de Google Fonts."
+msgstr ""
+
+#: inc/customizer-parts/customizer-performance.php:215
+msgid "Quick Link"
+msgstr ""
+
+#: inc/customizer-parts/customizer-woocommerce.php:64
+msgid "Random"
+msgstr "Aleatorio"
+
+#: inc/customizer-parts/customizer-control.php:22
+#| msgid "Learn more"
+msgid "Read more"
+msgstr "Leer más"
+
+#: inc/customizer-parts/customizer-control.php:538
+msgid "Read More Text"
+msgstr "Texto Leer más"
+
+#: template-parts/none/content-none.php:9
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"¿Preparado para publicar tu primera entrada? <a href=\"%1$s\">Empieza "
+"aquí</a>."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:33
+msgid "Recent Posts"
+msgstr "Entradas recientes"
+
+#: inc/customizer-parts/customizer-advertisment.php:16
+msgid ""
+"Recuerda las limitaciones y <a rel=\"nofollow\" target=\"_blank\" "
+"href=\"https://support.google.com/adsense/answer/48182\">politicas de "
+"Adsense de Google.</a>"
+msgstr ""
+
+#: inc/customizer-parts/customizer-performance.php:10
+msgid ""
+"Recuerda probar cada función por separado y comprobar que el sitio web no "
+"tiene errores."
+msgstr ""
+
+#: inc/meta-box.php:102 template-parts/single/content-related.php:16
+msgid "Related Posts"
+msgstr "Entradas relacionadas"
+
+#: searchform.php:17 template-parts/navbar/navbar-top.php:52
+#: template-parts/search/content-search-navbar.php:39
+msgid "Search"
+msgstr "Buscar"
+
+#: searchform.php:14 template-parts/search/content-search-navbar.php:36
+#: template-parts/search/content-search-navbar.php:36
+msgid "Search for:"
+msgstr "Buscar:"
+
+#: template-parts/header/header-default.php:47
+#: template-parts/header/header-jumbotron.php:25
+#, php-format
+msgid "Search results for %s"
+msgstr "Resultados de búsqueda para %s"
+
+#: inc/customizer-parts/customizer-social.php:209
+#: inc/customizer-parts/customizer-social.php:253
+#: inc/customizer-parts/customizer-social.php:298
+#: inc/customizer-parts/customizer-social.php:343
+msgid "Select Social Networks"
+msgstr "Seleccionar Redes Sociales"
+
+#: inc/customizer-parts/customizer-control.php:105
+msgid "SEO Settings"
+msgstr "Opciones SEO"
+
+#: inc/customizer-parts/customizer-woocommerce.php:11
+msgid "Shop configuration "
+msgstr "Configuración de la tienda"
+
+#: functions.php:245
+msgid "Shop Sidebar"
+msgstr "Barra lateral de tienda"
+
+#: inc/customizer-parts/customizer-control.php:503
+msgid "Show Author"
+msgstr "Mostrar autor"
+
+#: inc/customizer-parts/customizer-control.php:494
+msgid "Show Category"
+msgstr "Mostrar categoría"
+
+#: inc/customizer-parts/customizer-control.php:427
+msgid "Show Category Link"
+msgstr "Mostrar enlace a categoría"
+
+#: inc/customizer-parts/customizer-control.php:485
+msgid "Show Date"
+msgstr "Mostrar fecha"
+
+#: inc/customizer-parts/customizer-control.php:476
+msgid "Show Excerpt"
+msgstr "Mostrar descripción"
+
+#: inc/customizer-parts/customizer-control.php:418
+msgid "Show Related Posts"
+msgstr "Mostrar Entradas Relacionadas"
+
+#: inc/customizer-parts/customizer-control.php:409
+#: inc/customizer-parts/customizer-control.php:467
+msgid "Show Thumbnails"
+msgstr "Mostrar imagenes destacadas"
+
+#: inc/meta-box.php:73
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: inc/customizer-parts/customizer-control.php:368
+msgid "Sidebar Order"
+msgstr "Prioridad Barra Lateral"
+
+#: inc/customizer-parts/customizer-advertisment.php:31
+msgid "Single Ads"
+msgstr "Publicidad en Entradas"
+
+#: inc/customizer-parts/customizer-advertisment.php:51
+msgid "Single Mobile Ads"
+msgstr "Publicidad de Entradas en móvil"
+
+#: header.php:23
+msgid "Skip to content"
+msgstr "Saltar al contenido"
+
+#: inc/customizer-parts/customizer-social.php:35
+msgid "Social Settings"
+msgstr "Opciones de Redes Sociales"
+
+#: inc/meta-box.php:91
+msgid "Social Shares"
+msgstr "Redes Sociales"
+
+#: template-parts/none/content-none.php:11
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Lo sentimos pero no hemos encontrado lo que estás buscando. Prueba con "
+"diferentes palabras clave."
+
+#: inc/class-wp-license-manager-client.php:118
+#: inc/class-wp-license-manager-client.php:231
+msgid "Status: Activated"
+msgstr "Estado: Activado"
+
+#: inc/class-wp-license-manager-client.php:116
+#: inc/class-wp-license-manager-client.php:229
+msgid "Status: Not activated"
+msgstr "Estado: No activado"
+
+#: inc/customizer-parts/customizer-control.php:378
+msgid "Sticky Sidebar"
+msgstr "Barra lateral fija"
+
+#: inc/meta-box.php:56
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+#: inc/customizer-parts/customizer-gdpr.php:284
+msgid "Texto botón aceptar"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:297
+msgid "Texto botón configuración"
+msgstr ""
+
+#: inc/customizer-parts/customizer-gdpr.php:310
+msgid "Texto del link a la política de cookies"
+msgstr ""
+
+#: inc/extras.php:263
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"Esta descripción no existe por defecto, algunos temas pueden mostrarla."
+
+#: inc/meta-box.php:85
+msgid "Thumbnail"
+msgstr "Imagen destacada"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:133
+msgid "Title:"
+msgstr "Título:"
+
+#: inc/wpgallery.php:238
+msgid "Titles"
+msgstr "Títulos"
+
+#: inc/extras.php:249
+msgid "Top Description"
+msgstr "Descripción superior"
+
+#: inc/customizer-parts/customizer-social.php:36
+#: inc/customizer-parts/customizer-social.php:44
+#: inc/customizer-parts/customizer-social.php:50
+#: inc/customizer-parts/customizer-social.php:56
+msgid ""
+"Twitter counts need connect to <a target=\"_blank\" href=\"http:"
+"//newsharecounts.com/\">http://newsharecounts.com/</a>"
+msgstr ""
+"El contador de Twitter necesita conectarse a <a target=\"_blank\" "
+"href=\"http://newsharecounts.com/\">http://newsharecounts.com/</a>"
+
+#: inc/customizer-parts/customizer-control.php:595
+msgid "Typo Body"
+msgstr "Tipografía general"
+
+#: inc/customizer-parts/customizer-control.php:585
+msgid "Typo Headings"
+msgstr "Tipografía de los títulos"
+
+#: inc/customizer-parts/customizer-control.php:575
+msgid "Typo Logo"
+msgstr "Tipografía del logo"
+
+#: inc/customizer-parts/customizer-control.php:93
+msgid "Typography Settings"
+msgstr "Opciones de tipografías"
+
+#: inc/customizer-parts/customizer-gdpr.php:337
+msgid "Título del popup de configuración de cookies"
+msgstr ""
+
+#: inc/customizer-parts/ei/control.php:23
+msgid "Upload a file to import customization settings for this theme."
+msgstr "Subir un archivo para importar las opciones de customización del tema."
+
+#: inc/customizer-parts/ei/control.php:32
+msgid "Uploading..."
+msgstr "Subiendo..."
+
+#: inc/customizer-parts/customizer-gdpr.php:323
+msgid "URL de la política de cookies"
+msgstr ""
+
+#: inc/customizer-parts/customizer-control.php:48
+msgid ""
+"Usamos cookies y otras técnicas de rastreo para mejorar tu experiencia de "
+"navegación en nuestra web, para mostrarte contenidos personalizados y "
+"anuncios adecuados, para analizar el tráfico en nuestra web y para "
+"comprender de donde llegan nuestros visitantes."
+msgstr ""
+
+#: inc/woocommerce-filters.php:230 inc/woocommerce-filters.php:305
+msgid "View your shopping cart"
+msgstr "Ver carrito de compra"
+
+#: inc/customizer-parts/customizer-social.php:29
+msgid "WooCommerce"
+msgstr "Woocommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:37
+msgid "Woocommerce Breadcrumb Active"
+msgstr "Activar Migas de Pan Woocommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:44
+msgid "Woocommerce Breadcrumb Align"
+msgstr "Alineación Migas de Pan Woocommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:16
+msgid "Woocommerce Breadcrumbs"
+msgstr "Migas de Pan Woocommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:10
+msgid "Woocommerce Home"
+msgstr "Página principal de la tienda"
+
+#: inc/wpgallery.php:246
+msgid "Wrapper"
+msgstr "Contenedor"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:20
+msgid "Your site&#8217;s most recent Posts."
+msgstr "Las entradas recientes de tu página"
+
+#: inc/customizer-parts/customizer-performance.php:127
+msgid "“Preconnect” the location of your resources"
+msgstr "\"Preconecte\" la ubicación de sus recursos"
+
+#: inc/customizer-parts/customizer-performance.php:148
+msgid "“Prefetch” the location of your resources"
+msgstr "\"Prefetch\" la ubicación de sus recursos"
+
+#: inc/customizer-parts/customizer-performance.php:26
+#: inc/customizer-parts/customizer-performance.php:46
+#: inc/customizer-parts/customizer-performance.php:66
+#: inc/customizer-parts/customizer-performance.php:86
+#: inc/customizer-parts/customizer-performance.php:106
+msgid "“Preload” the location of your resources"
+msgstr "\"Precarga\" la ubicación de tus recursos"
