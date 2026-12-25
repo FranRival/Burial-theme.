@@ -375,6 +375,8 @@ require get_template_directory() . '/inc/yoast-filters.php';
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/advertisment.php';
 require get_template_directory() . '/inc/social.php';
+require get_template_directory() . '/inc/hero.php';
+require get_template_directory() . '/inc/external-thumbnail.php';
 
 
 

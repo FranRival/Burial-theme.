@@ -30,3 +30,5 @@
 	if (orbital_customize_option('orbital_layout_search_navbar')) {
 		get_template_part('template-parts/search/content-search', 'navbar');
 	}
+
+	get_template_part('template-parts/header/header', 'hero');

@@ -4,6 +4,9 @@
 
 function orbital_filter_gallery_img_atts($atts, $attachment, $size)
 {
+	if (empty($attachment) || empty($attachment->ID)) {
+		return $atts; // miniatura externa (sin adjunto)
+	}
 
 	//var_dump( get_intermediate_image_sizes() );
 	$image = wp_get_attachment_image_src($attachment->ID, $size);

@@ -6,7 +6,11 @@ $args = array (
     'post__not_in' => array(get_the_ID()),
     'posts_per_page'         => '6',
     'ignore_sticky_posts' => 1,
-    'meta_key' => '_thumbnail_id',
+    'meta_query' => array(
+        'relation' => 'OR',
+        array('key' => '_thumbnail_id', 'compare' => 'EXISTS'),
+        array('key' => 'external_thumb', 'compare' => 'EXISTS'),
+    ),
     );
 
 $query = new WP_Query($args);
